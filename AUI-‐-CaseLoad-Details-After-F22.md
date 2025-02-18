@@ -10,12 +10,13 @@ _There are two reports regarding **active students** based on their entry term a
 
 ### Scope and Components 
 
-> Dashboard: There are three statuses: completed, incomplete, and not submitted for each requirement. 
+* Dashboard: There are three statuses: `Completed`, `Incomplete`, and `Not Submitted` for each requirement. 
 
-* Complete: Student have submitted the form through Honors Portal and received approval for their completion. 
+    * `Complete`: Student have submitted the form through Honors Portal and received approval for their completion. 
 
-* Incomplete: Students have submitted the form through Honors Portal and received disapproval for their completion. 
+    * `Incomplete`: Students have submitted the form through Honors Portal and received disapproval for their completion. 
 
-* Not Submitted: Students have not submitted the form demonstrating their completion.  
+    * `Not Submitted`: Students have not submitted the form demonstrating their completion.  
 
-* Data Scope: The dashboard includes data on the number of students who entered the JGHC program each year since 2022, categorized by the term of entry: Fall, Spring, or Summer. 
+* Data Scope: The dashboard includes data on the number of students who entered the JGHC program each year since 2022, categorized by students'
+ entry term: `Fall`, `Spring`, or `Summer`. 
