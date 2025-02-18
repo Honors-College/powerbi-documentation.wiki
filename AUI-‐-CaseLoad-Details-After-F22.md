@@ -1,14 +1,12 @@
-_There are two reports regarding **active students** based on their entry term and compliance with requirements. This second report focuses on those who entered before Fall 2022. The categorization of requirements is automatically handled for each group._
-
 ### Purpose 
 
-> There is a dashboard and a table within this report.  
+> This report includes a **dashboard** and a **table** to track the progress of active students in the JGHC program, focusing on their requirement completion status. The students included began enrollment in **Fall 2022 - Present**.  
 
-* The dashboard provides an overview of active students currently enrolled in the JGHC, focusing on their status in meeting requirements. The students included began their Honors enrollment in 2022 or later. The dashboard tracks status across two requirements: academic and experiential. 
+* **Dashboard:** Provides an overview of Honors students' progress across two requirements—academic and experiential—with statuses categorized as `Completed`, `Incomplete`, or `Not Submitted`. 
 
-* The table provides detailed information about each student with highlighted about their requirement completion status.
+* **Table:** Displays detailed student-level data, highlighting individual requirement completion statuses.
 
-### Scope and Components 
+### Status Definitions
 
 * Dashboard: There are three statuses: `Completed`, `Incomplete`, and `Not Submitted` for each requirement. 
 
@@ -20,3 +18,9 @@ _There are two reports regarding **active students** based on their entry term a
 
 * Data Scope: The dashboard includes data on the number of students who entered the JGHC program each year since 2022, categorized by students'
  entry term: `Fall`, `Spring`, or `Summer`. 
+
+### Special Cases
+ 
+   * If a requirement requires multiple forms, it is considered **Completed** only when **all required forms are submitted and approved.**
+
+   * If any submission is **rejected**, the student can **resubmit** until approval is obtained. Previous failures do not affect final completion status as long as all required forms are ultimately approved.
