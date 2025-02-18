@@ -1,5 +1,3 @@
-_There are two reports regarding **active students** based on their entry term and compliance with requirements. This first report covers students who entered after Fall 2022. The categorization of requirements is automatically handled for each group._
-
 ### Purpose  
 > This report includes a **dashboard** and a **table** to track the progress of active students in the JGHC program, focusing on their requirement completion status. The students included began enrollment in **Fall 2021 – Summer 2022**.  
 
