@@ -4,7 +4,7 @@ _There are two reports regarding **active students** based on their entry term a
 
 > There is a dashboard and a table within this report.  
 
-* The dashboard provides an overview of active students currently enrolled in the JGHC, focusing on their status in meeting requirements. The students included began their enrollment in 2022 or later. The dashboard tracks status across two requirements: academic and experiential. 
+* The dashboard provides an overview of active students currently enrolled in the JGHC, focusing on their status in meeting requirements. The students included began their Honors enrollment in 2022 or later. The dashboard tracks status across two requirements: academic and experiential. 
 
 * The table provides detailed information about each student with highlighted about their requirement completion status.
 
