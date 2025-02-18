@@ -1,3 +1,5 @@
+_There are two reports regarding **active students** based on their entry term and compliance with requirements. This second report focuses on those who entered before Fall 2022. The categorization of requirements is automatically handled for each group._
+
 ### Purpose 
 
 > There is a dashboard and a table within this report.  
