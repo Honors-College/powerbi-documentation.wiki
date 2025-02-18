@@ -5,4 +5,4 @@ _This report provides a summary of students who have **graduated** from JGHC._
 
 ### Scope and Components  
 
-* The report tracks graduated students who have entered JGHC from 2000 to the present, categorized by term: "Fall," "Spring," and "Summer." It also includes detailed information on their race, gender, and major. 
+* The report tracks graduated students who have entered JGHC from 2000 to the present, categorized by term: `Fall`, `Spring`, and `Summer`. It also includes detailed information on their race, gender, and major. 
