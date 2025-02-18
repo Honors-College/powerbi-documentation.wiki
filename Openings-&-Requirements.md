@@ -1,5 +1,3 @@
-Openings & Requirements
-
 _This report outlines the specific requirements for every research opportunity in detail._
 ### Purpose  
 * This report includes a single dashboard "Requirements" and a table "Requirements – Details" to track different categories that help students navigating and better preparing for research application.    
