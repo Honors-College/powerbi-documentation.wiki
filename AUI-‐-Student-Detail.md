@@ -1,11 +1,13 @@
-_This report provides details on students’ Honors course completions and their **demographic information**._
+_This report provides detailed insights into students’ Honors course completions and their demographic information._
 ### Purpose  
+The report includes:
 
-> This report contains a dashboard called “Summary” and a table called “Details.” 
-* The "Summary" dashboard provides visualizations on current Honors students’ demographic, while the "Details" table provides a comprehensive view of individual student information. 
+* **Summary Dashboard:** Visualizes demographics of current Honors students.
+
+* **Details Table:** Displays individual student information.
 
 ### Scope and Components 
 
-* “Summary” Dashboard: The dashboard contains multiple charts on gender, race, and the number of courses has been taken per current Honors student. 
+* **Summary Dashboard:** Contains charts on gender, race, and the number of Honors courses taken per student.
 
-* “Details” Table: The table offers student information, specifically "USF ID," "Standing," "Email," "Major," "Overall GPA," "Campus," and the name of courses offered by the Honors College. 
+* **Details Table:** Provides a comprehensive view of student data, including `USF ID`, `Standing`, `Email`, `Major`, `Overall GPA`, `Campus`, and the name of **Honors courses** they enrolled. _(A student may enroll in 0 or many Honors courses per semester.)_
