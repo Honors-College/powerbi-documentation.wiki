@@ -1,8 +1,16 @@
-_This report provides a summary of JGHC students who have not been **retained**._
+_This report summarizes JGHC students who have not been retained, providing insights into their academic standing, reasons for departure, and demographics._
+
 ### Purpose  
 
-* This report features a single dashboard that displays the reasons, academic standing, and demographics of students who have either on `probation`, are `dismissed`, or have `left` the Honors College. 
+* This report features a single dashboard that tracks:
+    * Reasons students are no longer in the Honors College.
+
+    * Academic standing (probation, dismissal, or voluntary departure).
+
+    * Demographic details of unretained students (major, gender, and race).
 
 ### Scope and Components 
 
-* The report tracks the total number of unretained students, including their Honors standing, reasons for leaving, major, race, and gender, up to the present. 
+* Tracks the **total number of unretained students** up to the present.
+
+* Includes **Honors standing**, **reasons for leaving**, **major**, **race**, and **gender**.
