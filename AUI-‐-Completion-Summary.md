@@ -1,10 +1,35 @@
-_This report provides a summary of Honors students with their status of **requirements completion**._
+_This report summarizes the **requirement completion status** of all Honors students._
+
 ### Purpose 
 
-> This report contains two dashboards: "Active" and "All-Time." 
-* The "Active" dashboard provides a requirement completion summary for current Honors students, while the "All-Time" dashboard offers a summary of all enrolled Honors students up to the present. 
+The report includes two dashboards:
+
+ * **Active Dashboard** – Displays requirement completion for current Honors students.
+
+ * **All-Time Dashboard** – Provides a historical summary of all Honors students up to the present.
+
+### Status Definitions
+* `Completed`: The student has submitted the required form(s) through the Honors Portal and received approval.
+
+* `Incomplete`: The student has either:
+    * Submitted the form(s), but at least one was disapproved, or
+
+    * Not submitted any forms.
+
+* `Not Applicable`: The requirement does not apply to the student.
+
 
 ### Scope and Components 
 
-* The “Active” dashboard describes the requirements for only active students (within 4 year, active/probation status), distinguishing between those before Fall 2022 and after, and includes their majors. 
-* The “All-Time” dashboard displays academic tracks, global and experiential tracks, along with demographic details such as gender, race, and major. 
+* Active Dashboard:
+
+    * Covers students within four years in active or probation status.
+
+    * Differentiates students who started **before** and **after** Fall 2022.
+
+    * Includes student majors.
+
+* All-Time Dashboard:
+    * Tracks academic, global, and experiential requirements.
+
+    * Displays demographic details (gender, race, and campus).
