@@ -1,8 +1,19 @@
-_This report tracks opportunities posted on the portal, categorizing them into internal and external opportunities._
+_This report tracks research opportunities posted on the portal, categorizing them as internal or external opportunities._
 ### Purpose  
+The report features a dashboard that visualizes:
 
-* This report outlines a dashboard that visualizes the total number of research opportunities, categorized into internal opportunities posted by faculty and USF-recognized departments, and external opportunities from community partners around USF. 
+* **Total number of research opportunities**
+
+* **Internal opportunities** posted by faculty and USF-recognized departments
+
+* **External opportunities** from community partners around USF
 
 ### Scope and Components  
 
-* This report details the total number of posted research opportunities, expected durations for each, opportunities by campus, and their approval status for external research posting. 
+The report provides details on:
+
+* **Total number of posted research opportunities**
+
+* **Expected duration** of each opportunity
+
+* **Opportunities by campus**
