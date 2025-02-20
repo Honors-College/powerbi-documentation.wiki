@@ -1,7 +1,18 @@
-_This report describes the demographic of students currently registered a profile on the Research Portal. Their information their profile to see candidacy profile._ 
+_This report provides insights into the demographics of students who have registered a profile on the Research Portal, helping faculty and application posters assess potential candidates._ 
 ### Purpose 
-* This report features a "Talent Pool" dashboard and a "Talent Pool – Details" table to track various categories, helping faculty and application posters understand the current talent pool on the Research Portal. It also highlights students' strengths. 
+The report features:
+
+* **Talent Pool Dashboard**: Visualizes key student demographics and strengths.
+* **Talent Pool – Details Table**:  Tracks specific student attributes to help identify strong candidates.
 
 ### Scope and Components 
 
-* The report provides an overview of the total lifetime number of students who have registered a profile, with a focus on active honors students and those who have publications prior to their research. Additional information on the Details page includes the student's name, gender, race, GPA, college, and campus. 
+The report includes:
+
+* **Total number of registered student profiles** (lifetime)
+
+* Focus on **active Honors students**
+
+* Students with **prior publications**
+
+* **Detailed student information**, including: `Name`, `Gender`, `Race`, `GPA`, `College`, `Campus`.
