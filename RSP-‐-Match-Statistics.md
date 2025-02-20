@@ -1,11 +1,36 @@
-_This report provides insights into student applications, highlighting the relationships between students and application posters, as well as the status of these applications._
+_This report provides insights into student applications, focusing on their relationships with research opportunity postings and the status of submitted applications._
 
 ### Purpose 
 
-* This report presents the "Opportunity Matches" dashboard, offering administrators a comprehensive view of key metrics, including the number of applications and active research groups posting opportunities. It highlights trends in application volume, identifies which research groups are actively posting, and provides insights into the backgrounds of frequently applying students and the skills most sought after in applications. Additionally, two tables in the "Opportunity Matches – Details" section allow for in-depth analysis of application activity and engagement between students and research groups, showcasing capacity and application statuses. 
+The report features the **Opportunity Matches** dashboard, giving administrators a comprehensive view of key metrics, including:
+
+* **Total applications submitted**
+
+* **Active research groups** posting opportunities
+
+* **Trends** in application volume and engagement
+
+* Backgrounds of **frequent applicants** and **in-demand skills**
+
+Additionally, the **Opportunity Matches – Details** section contains two tables for in-depth analysis, tracking student engagement with research groups, capacity, and application statuses.
 
 ### Scope and components  
+* **Total lifetime applications** overview
 
-* The report provides an overview of total lifetime applications, highlights the research groups receiving the most submissions, and shows how student majors align with specific domains. It also covers application statuses, paid opportunities, and the major of each applicant. 
+* **Top research groups** receiving the most applications
 
-* Two detailed tables offer specific information for each opportunity, including capacity, the number of applicants, as well as the number of interviews, accepted, and denied candidates.
+* **Alignment of student majors** with specific research domains
+
+* **Application statuses** (submitted, accepted, denied, etc.)
+
+* **Paid opportunities** breakdown
+
+* **Applicant majors** analysis
+
+### Detailed Tables
+Each opportunity includes specific details such as:
+* **Capacity** and **number of applicants**
+
+* **Interviews conducted**
+
+* **Accepted** and **denied candidates**
