@@ -11,7 +11,7 @@
 
 * [Graduation Report](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Graduation-Report)
 
-* [Attrition Report](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Retention-Report)
+* [Attrition Report](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Attrition-Report)
 
 * [Completion Summary](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Completion-Summary)
 
