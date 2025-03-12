@@ -1,4 +1,4 @@
-_This report summarizes JGHC students who have not been retained, providing insights into their academic standing, reasons for departure, and demographics._
+_This report summarizes JGHC students who have not been retained (status including `dismissed', `left`, 'probationary`), providing insights into their academic standing, reasons for departure, and demographics._
 
 ### Purpose  
 
