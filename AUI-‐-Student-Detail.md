@@ -1,4 +1,4 @@
-_This report provides detailed insights into students’ Honors course completions and their demographic information._
+_This report provides detailed insights into `active` and `probation` students’ Honors course completions and their demographic information._
 ### Purpose  
 The report includes:
 
