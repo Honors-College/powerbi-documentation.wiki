@@ -1,4 +1,4 @@
-_This report analyzes **appointments** made by Honors students with their advisors, providing insights into **scheduling patterns and trends**._
+_This report analyzes **appointments** made by Honors `active` and `probationary` students with their advisors, providing insights into **scheduling patterns and trends**._
 ### Purpose 
 
 * The report features a single dashboard that tracks:
