@@ -1,5 +1,5 @@
 ### Purpose  
-> This report includes a **dashboard** and a **table** to track the progress of active students in the JGHC program, focusing on their requirement completion status. The students included began enrollment in **Fall 2021 – Summer 2022**.  
+> This report includes a **dashboard** and a **table** to track the progress of `active` and `probationary` students in the JGHC program, focusing on their requirement completion status. The students included began enrollment in **Fall 2021 – Summer 2022**.  
 
 - **Dashboard**: Provides an overview of  `active` and `probationary` students' progress across three requirements—**academic, community, and global**—with statuses categorized as `Completed`, `Incomplete`, or `Not Submitted`.  
 
