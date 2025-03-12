@@ -1,12 +1,12 @@
-_This report summarizes the **requirement completion status** of all Honors students._
+_This report summarizes the **requirement completion status** of all-time Honors students._
 
 ### Purpose 
 
 The report includes two dashboards:
 
- * **Active Dashboard** – Displays requirement completion for current Honors students.
+ * **Active Dashboard** – Displays requirement completion for `active` and `probationary` Honors students.
 
- * **All-Time Dashboard** – Provides a historical summary of all Honors students up to the present.
+ * **All-Time Dashboard** – Provides a historical summary of all-time Honors students up to the present.
 
 ### Status Definitions
 * `Completed`: The student has submitted the required form(s) through the Honors Portal and received approval.
