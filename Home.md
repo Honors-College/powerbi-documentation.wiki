@@ -17,6 +17,8 @@
 
 * [Student Detail](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Student-Detail)
 
+* [Probation Details](https://github.com/Honors-College/powerbi-documentation/wiki/AUI-%E2%80%90-Probation-Details)
+
 </details>
 
 
